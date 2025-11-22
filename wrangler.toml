@@ -1,0 +1,21 @@
+name = "promohub-engage"
+main = "src/index.ts"
+compatibility_date = "2024-11-07"
+compatibility_flags = ["nodejs_compat"]
+
+kv_namespaces = [
+  { binding = "CHAT_KV",     id = "548d97bb497e43cfac7a5652e4ecfcb4" },
+  { binding = "LEADS_KV",    id = "2d0fd609938d48fd9c5c9249199873a6" },
+  { binding = "VOUCHERS_KV", id = "ff50297cb12e43a4abf548827a5b3993" },
+  { binding = "FEEDBACK_KV", id = "5ec728a7bf8f4a4badc2237fe2a6570d" },
+  { binding = "BUSINESS_KV", id = "c5d1921f0af04edc9836ccabbd2f5d9d" }
+]
+
+
+[vars]
+OPENAI_MODEL = "gpt-5"
+
+# ✅ Wrangler v4 static asset configuration
+[assets]
+binding = "ASSETS"
+directory = "./public"
